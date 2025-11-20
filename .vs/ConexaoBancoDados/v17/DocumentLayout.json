@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|c:\\users\\2024202060021\\source\\repos\\conexaobancodados\\conexaobancodados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|solutionrelative:conexaobancodados\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|c:\\users\\2024202060021\\source\\repos\\conexaobancodados\\conexaobancodados\\dao\\funcionariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|solutionrelative:conexaobancodados\\dao\\funcionariodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|c:\\users\\2024202060021\\source\\repos\\conexaobancodados\\conexaobancodados\\models\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|solutionrelative:conexaobancodados\\models\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|c:\\users\\2024202060021\\source\\repos\\conexaobancodados\\conexaobancodados\\utilitarios\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CF111EB-F2DD-4658-B575-BA2F8E364A18}|ConexaoBancoDados\\ConexaoBancoDados.csproj|solutionrelative:conexaobancodados\\utilitarios\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FuncionarioDAO.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\DAO\\FuncionarioDAO.cs",
+              "RelativeDocumentMoniker": "ConexaoBancoDados\\DAO\\FuncionarioDAO.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\DAO\\FuncionarioDAO.cs",
+              "RelativeToolTip": "ConexaoBancoDados\\DAO\\FuncionarioDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:26:53.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Models\\Funcionario.cs",
+              "RelativeDocumentMoniker": "ConexaoBancoDados\\Models\\Funcionario.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Models\\Funcionario.cs",
+              "RelativeToolTip": "ConexaoBancoDados\\Models\\Funcionario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:12:48.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Conexao.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Utilitarios\\Conexao.cs",
+              "RelativeDocumentMoniker": "ConexaoBancoDados\\Utilitarios\\Conexao.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Utilitarios\\Conexao.cs",
+              "RelativeToolTip": "ConexaoBancoDados\\Utilitarios\\Conexao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:39:03.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Program.cs",
+              "RelativeDocumentMoniker": "ConexaoBancoDados\\Program.cs",
+              "ToolTip": "C:\\Users\\2024202060021\\source\\repos\\ConexaoBancoDados\\ConexaoBancoDados\\Program.cs",
+              "RelativeToolTip": "ConexaoBancoDados\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T23:32:51.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
