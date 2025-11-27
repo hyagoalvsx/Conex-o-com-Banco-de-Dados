@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConexaoBancoDados")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c31c2eae20a8271ad277b2bd1c1986c3b99cc06d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConexaoBancoDados")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConexaoBancoDados")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

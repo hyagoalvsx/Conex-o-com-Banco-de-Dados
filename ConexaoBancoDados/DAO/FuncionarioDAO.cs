@@ -1,4 +1,4 @@
-﻿
+﻿using ConexaoBancoDados.Interfaces;
 using ConexaoBancoDados.Models;
 using ConexaoBancoDados.Utilitarios;
 using MySql.Data.MySqlClient;
@@ -6,9 +6,10 @@ using MySql.Data.MySqlClient;
 
 namespace ConexaoBancoDados.DAO
 {
-    internal class FuncionarioDAO
+    internal class FuncionarioDAO:IDao<Funcionario>
     {
-        public void Insert (Funcionario funcionario)
+
+        public void Create (Funcionario funcionario)
         {
             try
             {
@@ -30,7 +31,7 @@ namespace ConexaoBancoDados.DAO
                 throw new Exception(ex.Message);
             }
         }
-        public void Upadate(Funcionario funcionario)
+        public void Update(Funcionario funcionario)
         {
             try
             {
@@ -75,7 +76,7 @@ namespace ConexaoBancoDados.DAO
                 throw new Exception (ex.Message);
             }
         }
-        public List<Funcionario> List()
+        public List<Funcionario> GetAll()
         {
             List<Funcionario> listaFuncionario = new List<Funcionario>();
             try
